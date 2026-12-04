@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.site",
-    "port": 25565,
-    "version": "1.20.1",
+    "ip": "aitougal.aternos.me",
+    "port": 52250,
+    "version": "1.19.83.01",
     "try-creative": false
   },
   "position": {
